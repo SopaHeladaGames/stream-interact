@@ -13,7 +13,8 @@ export const config = {
   twitch: {
     clientId: required('TWITCH_CLIENT_ID'),
     clientSecret: required('TWITCH_CLIENT_SECRET'),
-    redirectUri: process.env.TWITCH_REDIRECT_URI ?? 'http://localhost:3000/auth/callback',
+    // Si no se indica, sigue al PORT (debe coincidir con la "OAuth Redirect URL" de tu app en dev.twitch.tv)
+    redirectUri: process.env.TWITCH_REDIRECT_URI ?? `http://localhost:${Number(process.env.PORT ?? 3000)}/auth/callback`,
     // Permisos que pedimos al iniciar sesión con Twitch
     scopes: [
       'channel:read:redemptions',

@@ -36,8 +36,8 @@
           "message": "🧟 {user} le mandó una horda de zombis a {target}"
         }
       ],
-      "enabled": false,
-      "target": "chat"
+      "enabled": true,
+      "target": "chat-random"
     },
     {
       "id": "cholos",
@@ -64,8 +64,8 @@
           "message": "💀 {user} mandó a los cholos por {target}"
         }
       ],
-      "enabled": false,
-      "target": "chat"
+      "enabled": true,
+      "target": "chat-random"
     },
     {
       "id": "creepers",
@@ -93,8 +93,8 @@
           "message": "💥 {user} rodeó a {target} con 10 creepers"
         }
       ],
-      "enabled": false,
-      "target": "chat"
+      "enabled": true,
+      "target": "chat-random"
     },
     {
       "id": "hambre",
@@ -121,8 +121,8 @@
           "message": "🍗 {user} le dio hambre a todos por 2 minutos"
         }
       ],
-      "enabled": false,
-      "target": "chat"
+      "enabled": true,
+      "target": "chat-random"
     },
     {
       "id": "esqueletos",
@@ -149,8 +149,8 @@
           "message": "🏹 {user} mandó una patrulla de esqueletos a todos"
         }
       ],
-      "enabled": false,
-      "target": "chat"
+      "enabled": true,
+      "target": "chat-random"
     },
     {
       "id": "lento",
@@ -177,8 +177,8 @@
           "message": "🐢 {user} puso a todos en cámara lenta 10 segundos"
         }
       ],
-      "enabled": false,
-      "target": "chat"
+      "enabled": true,
+      "target": "chat-random"
     },
     {
       "id": "comida",
@@ -202,7 +202,7 @@
           "color": "gold"
         }
       ],
-      "enabled": false,
+      "enabled": true,
       "target": "all"
     },
     {
@@ -238,7 +238,8 @@
           "message": "👁️ {user} invocó una patrulla warden. Suerte, {target}..."
         }
       ],
-      "enabled": false
+      "enabled": true,
+      "target": "chat-random"
     },
     {
       "id": "modo-caos",
@@ -253,7 +254,7 @@
           "seconds": 600
         }
       ],
-      "enabled": false
+      "enabled": true
     },
     {
       "id": "bits-1000",
@@ -281,8 +282,8 @@
           "message": "🏹 ¡{user} mandó 50 esqueletos a {target}! Gracias por el apoyo 💜"
         }
       ],
-      "enabled": false,
-      "target": "random"
+      "enabled": true,
+      "target": "chat-random"
     },
     {
       "id": "bits-500",
@@ -312,7 +313,8 @@
           "message": "☠️ ¡{user} invocó un Wither! Gracias por el apoyo 💜"
         }
       ],
-      "enabled": false
+      "enabled": true,
+      "target": "chat-random"
     },
     {
       "id": "bits-100",
@@ -341,8 +343,8 @@
           "message": "🧟 ¡{user} mandó 20 zombis a {target}! Gracias por el apoyo 💜"
         }
       ],
-      "enabled": false,
-      "target": "random"
+      "enabled": true,
+      "target": "chat-random"
     }
   ]
 }

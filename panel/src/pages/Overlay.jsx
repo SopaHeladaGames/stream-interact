@@ -1,7 +1,8 @@
 import { useEffect, useRef, useState } from 'react';
 import { api } from '../api.js';
 
-const ORIGIN = 'http://localhost:3000';
+// Las URLs para OBS usan el mismo puerto que el panel (el PORT del .env). En desarrollo (Vite, :5173) el backend sigue en el PORT.
+const ORIGIN = window.location.port === '5173' ? `http://localhost:${import.meta.env.VITE_BACKEND_PORT ?? 3000}` : window.location.origin.replace('127.0.0.1', 'localhost');
 const URLS = [
   { id: 'todo', label: 'Todo (alertas, votación, contadores y top)', path: '/overlay', hint: 'Una sola fuente para todo. La más sencilla.' },
   { id: 'alertas', label: 'Solo alertas', path: '/overlay?widget=alertas', hint: 'Para acomodar las alertas por separado.' },
